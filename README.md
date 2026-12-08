@@ -70,7 +70,7 @@ BookHaven demonstrates how HTML and CSS can be used to develop an attractive and
 
 ---
 
-**Developed by:** Your Name
+**Developed by:** Venigalla Venkata Nagadurga
 
 **Project Type:** Mini Project
 
